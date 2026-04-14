@@ -1,0 +1,1 @@
+microsoft_365_agents = "https://learn.microsoft.com/en-us/microsoft-365/agents-sdk/quickstart?pivots=python"
